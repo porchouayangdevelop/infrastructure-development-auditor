@@ -1,0 +1,27 @@
+{
+  "name": "infrastructure-development-auditor",
+  "version": "1.0.0",
+  "description": "Installable Gemini/Antigravity skill for reusable Docker Compose infrastructure auditing and generation",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "infrastructure-development-auditor": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    ".agent/skills/infrastructure-development-auditor/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "google-antigravity",
+    "gemini",
+    "agent-skill",
+    "docker-compose",
+    "devops",
+    "infrastructure"
+  ]
+}
