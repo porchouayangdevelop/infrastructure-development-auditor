@@ -1,0 +1,8 @@
+name: ${COMPOSE_PROJECT_NAME:-dev-infra}
+
+services: {}
+
+networks:
+  app-net:
+    name: ${COMPOSE_PROJECT_NAME:-dev-infra}-net
+    driver: bridge
